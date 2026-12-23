@@ -22,7 +22,7 @@ I build tools that remove manual work: OAuth integrations, scrapers, Telegram bo
 
 ---
 
-### 🚀 Featured projects
+### Featured projects
 
 | Project | Description |
 |---------|-------------|
