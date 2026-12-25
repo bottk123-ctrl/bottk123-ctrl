@@ -35,7 +35,7 @@ I build tools that remove manual work: OAuth integrations, scrapers, Telegram bo
 
 ---
 
-### 💼 What I can build for you
+### What I can build for you
 
 - **API integrations & OAuth** — Google / YouTube, Telegram, custom REST clients
 - **Data automation** — scrapers, scheduled reports, dashboards, PostgreSQL storage
