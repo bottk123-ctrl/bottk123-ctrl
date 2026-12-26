@@ -44,7 +44,7 @@ I build tools that remove manual work: OAuth integrations, scrapers, Telegram bo
 
 ---
 
-### 📫 Contact
+### Contact
 
 Open to freelance work and collaborations.
 
